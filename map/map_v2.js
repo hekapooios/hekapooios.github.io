@@ -2158,7 +2158,7 @@ var map =
         },
         {
             "title": "S5L8740",
-            "subtitle": "Apple SoC M2R?",
+            "subtitle": "Apple SoC M4",
             "devices": [
                 "iPod nano (7th generation)"
             ],
