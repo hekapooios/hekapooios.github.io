@@ -1846,6 +1846,48 @@ var map =
             "__devices": "SoC for iPhone 15 Pro, iPhone 15 Pro Max and iPad mini (7th generation)"
         },
         {
+            "title": "Apple S9/S10",
+            "subtitle": "Apple SoC Caicos M11 (T8310)",
+            "devices": [
+                "Apple Watch Series 9",
+                "Apple Watch Series 10",
+                "Apple Watch Ultra 2",
+                "Apple Watch SE 3",
+                "Apple Watch Series 11",
+                "Apple Watch Ultra 3",
+                "HomePod mini 2"
+            ],
+            "picture": "resources/images/Apple_S9_module.png",
+            "roms": [
+                {
+                    "title": "SecureROM for t8310si, iBoot-8104.0.0.400.32",
+                    "link": "resources/APROM/SecureROM for t8310si, iBoot-8104.0.0.400.32",
+                    "revisions": [
+                        {
+                            "name": "B1",
+                            "rev": "prod"
+                        }
+                    ],
+                    "__title": "SecureROM for t8310si, iBoot-8104.0.0.400.32",
+                    "__divider": true
+                },
+                {
+                    "title": "AppleSEPROM-842.0.0.201.3",
+                    "link": "resources/SEPROM/AppleSEPROM-842.0.0.201.3",
+                    "revisions": [
+                        {
+                            "name": "B1",
+                            "rev": "prod"
+                        }
+                    ],
+                    "__seprom": true,
+                    "__title": "AppleSEPROM-842.0.0.201.3",
+                    "__divider": false
+                }
+            ],
+            "__devices": "SoC for Apple Watch Series 9, Apple Watch Series 10, Apple Watch Ultra 2, Apple Watch SE 3, Apple Watch Series 11, Apple Watch Ultra 3 and HomePod mini 2"
+        },
+        {
             "title": "Apple M3 Max (16-core)",
             "subtitle": "Apple SoC Palma 1C H15C (T6031)",
             "devices": [
